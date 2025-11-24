@@ -1,0 +1,145 @@
+<ion-app>
+
+  <!-- MENU -->
+  <ion-menu contentId="main-content" side="start">
+    <ion-header>
+      <ion-toolbar color="light" class="menu-header">
+
+        <!-- BÊN TRÁI -->
+        <div class="left-title" slot="start">DANH MỤC</div>
+
+        <!-- BÊN PHẢI: ADMIN + BELL -->
+        <div class="right-admin" slot="end">
+          <span class="admin-name">Admin</span>
+          <ion-icon name="notifications-outline" class="bell"></ion-icon>
+        </div>
+
+      </ion-toolbar>
+    </ion-header>
+
+    <ion-content class="menu-content">
+
+      <!-- SOẠN + TÌM KIẾM TRÊN 1 DÒNG -->
+      <div class="menu-actions-row">
+
+        <div class="action-box compose-box">
+          <ion-icon name="create-outline"></ion-icon>
+          <span>Soạn</span>
+        </div>
+
+        <div class="action-box search-box">
+          <ion-icon name="search-outline"></ion-icon>
+          <input type="text" placeholder="Tìm" />
+        </div>
+
+      </div>
+
+      <ion-list class="menu-list">
+
+        <ion-item routerLink="/mailbox/all" class="menu-item" detail="false">
+          <ion-icon name="mail-unread-outline" slot="start"></ion-icon>
+          Tất cả thư
+        </ion-item>
+
+        <ion-item routerLink="/mailbox/inbox" class="menu-item" detail="false">
+          <ion-icon name="mail-outline" slot="start"></ion-icon>
+          Hộp thư đến
+        </ion-item>
+
+        <ion-item routerLink="/mailbox/sent" class="menu-item" detail="false">
+          <ion-icon name="send-outline" slot="start"></ion-icon>
+          Đã gửi
+        </ion-item>
+
+        <ion-item routerLink="/mailbox/draft" class="menu-item" detail="false">
+          <ion-icon name="document-text-outline" slot="start"></ion-icon>
+          Thư nháp
+        </ion-item>
+
+        <ion-item routerLink="/mailbox/spam" class="menu-item" detail="false">
+          <ion-icon name="alert-circle-outline" slot="start"></ion-icon>
+          Thư rác
+        </ion-item>
+
+        <ion-item routerLink="/mailbox/trash" class="menu-item" detail="false">
+          <ion-icon name="trash-outline" slot="start"></ion-icon>
+          Thùng rác
+        </ion-item>
+
+        <ion-item routerLink="/mailbox/star" class="menu-item" detail="false">
+          <ion-icon name="star-outline" slot="start"></ion-icon>
+          Thư đánh dấu
+        </ion-item>
+
+        <ion-item *ngIf="isAdmin" routerLink="/account" class="menu-item" detail="false">
+          <ion-icon name="settings-outline" slot="start"></ion-icon>
+          Quản lí
+        </ion-item>
+
+        <ion-item routerLink="/mailbox/scheduled" class="menu-item" detail="false">
+          <ion-icon name="time-outline" slot="start"></ion-icon>
+          Đã lên lịch
+        </ion-item>
+
+      </ion-list>
+
+      <div class="logout-container">
+        <ion-item routerLink="/logout" class="menu-item logout-item" detail="false">
+          <ion-icon name="log-out-outline" slot="start"></ion-icon>
+          Đăng xuất
+        </ion-item>
+      </div>
+
+    </ion-content>
+  </ion-menu>
+
+  <!-- MAIN -->
+  <div id="main-content" class="page-wrapper">
+
+    <!-- HEADER -->
+    <ion-header class="app-header" translucent>
+      <ion-toolbar class="toolbar-custom">
+        <!-- Menu button -->
+        <ion-buttons slot="start">
+          <ion-menu-button class="menu-btn" style="font-size:30px;color:black"></ion-menu-button>
+        </ion-buttons>
+
+        <!-- Container search + admin -->
+        <div class="search-admin-container">
+          <ion-searchbar class="search-custom" placeholder="Tìm kiếm trong thư"></ion-searchbar>
+          <div class="header-name">Admin</div>
+        </div>
+      </ion-toolbar>
+    </ion-header>
+
+
+    <!-- CONTENT -->
+    <ion-content fullscreen class="content-area">
+      <div class="section-title">Chính</div>
+
+      <div class="mail-list">
+        <div class="mail-item">
+          <div class="av-circle">A</div>
+          <div class="mail-info">
+            <div class="mail-title">Tiêu đề email</div>
+            <div class="mail-subtitle">Nội dung tóm tắt...</div>
+          </div>
+          <div class="date">12:30</div>
+        </div>
+      </div>
+    </ion-content>
+
+    <!-- FOOTER -->
+    <ion-footer>
+      <ion-toolbar>
+        <ion-buttons slot="end">
+          <ion-button fill="clear">
+            <ion-icon name="create-outline" style="font-size:30px;color:black"></ion-icon>
+          </ion-button>
+        </ion-buttons>
+      </ion-toolbar>
+    </ion-footer>
+
+  </div>
+
+</ion-app>

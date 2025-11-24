@@ -1,0 +1,61 @@
+<ion-header>
+  <ion-toolbar>
+    <div class="header-bar">
+      <div class="title">Admin</div>
+      <ion-icon name="log-out-outline" class="logout-icon"></ion-icon>
+    </div>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+
+  <div class="page-title">
+    Tất cả các tài khoản
+  </div>
+
+  <!-- SEARCH BAR -->
+  <ion-searchbar placeholder="Tìm kiếm theo email..." show-clear-button="always"></ion-searchbar>
+
+  <!-- ACCOUNT LIST -->
+  <div class="account-list">
+
+    <ion-card class="account-card">
+      <ion-card-content class="account-item">
+        <div class="info">
+          <div class="email">account.one@email.com</div>
+          <span class="status active">Đang hoạt động</span>
+        </div>
+        <ion-icon name="ellipsis-vertical" class="menu-icon"></ion-icon>
+      </ion-card-content>
+    </ion-card>
+
+    <ion-card class="account-card">
+      <ion-card-content class="account-item">
+        <div class="info">
+          <div class="email">account.two@email.com</div>
+          <span class="status inactive">Chưa hoạt động</span>
+        </div>
+        <ion-icon name="ellipsis-vertical" class="menu-icon"></ion-icon>
+      </ion-card-content>
+    </ion-card>
+
+    <ion-card class="account-card">
+      <ion-card-content class="account-item">
+        <div class="info">
+          <div class="email">account.three@email.com</div>
+          <span class="status locked">Đang khóa</span>
+        </div>
+        <ion-icon name="ellipsis-vertical" class="menu-icon"></ion-icon>
+      </ion-card-content>
+    </ion-card>
+
+  </div>
+
+  <!-- FLOATING BUTTON -->
+  <ion-fab vertical="bottom" horizontal="end" slot="fixed">
+    <ion-fab-button>
+      <ion-icon name="add"></ion-icon>
+    </ion-fab-button>
+  </ion-fab>
+
+</ion-content>
