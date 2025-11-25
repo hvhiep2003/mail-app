@@ -13,10 +13,16 @@ export const routes: Routes = [
   },
   {
     path: 'mailbox',
-    loadComponent: () => import('./pages/mailbox/mailbox.page').then( m => m.MailboxPage)
+    loadComponent: () => import('./pages/mailbox/mailbox.page').then(m => m.MailboxPage)
   },
   {
     path: 'account',
-    loadComponent: () => import('./pages/account/account.page').then( m => m.AccountPage)
+    loadComponent: () => import('./pages/account/account.page').then(m => m.AccountPage)
   },
+  {
+    path: 'add-user',
+    loadComponent: () =>
+      import('./pages/add-user/add-user.page').then(m => m.AddUserPage)
+  }
+
 ];
