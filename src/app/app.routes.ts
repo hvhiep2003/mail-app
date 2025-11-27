@@ -23,6 +23,10 @@ export const routes: Routes = [
     path: 'add-user',
     loadComponent: () =>
       import('./pages/add-user/add-user.page').then(m => m.AddUserPage)
-  }
+  },  {
+    path: 'account-info',
+    loadComponent: () => import('./pages/account-info/account-info.page').then( m => m.AccountInfoPage)
+  },
+
 
 ];
