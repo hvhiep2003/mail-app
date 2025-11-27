@@ -1,15 +1,19 @@
 import { Component } from '@angular/core';
 import { IonicModule } from '@ionic/angular';
 import { CommonModule } from '@angular/common';
-import { RouterModule } from '@angular/router'; // <- bắt buộc để dùng <router-outlet>
+import { RouterModule } from '@angular/router';
 
 @Component({
   selector: 'app-mailbox',
-  standalone: true,        // <- quan trọng
-  imports: [IonicModule, CommonModule, RouterModule],  // <- thêm RouterModule
+  standalone: true,
+  imports: [IonicModule, CommonModule, RouterModule],
   templateUrl: './mailbox.page.html',
   styleUrls: ['./mailbox.page.scss']
 })
 export class MailboxPage {
+
+  constructor() { }
+
   isAdmin = true;
+
 }

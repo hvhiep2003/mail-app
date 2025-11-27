@@ -2,7 +2,7 @@
   <ion-toolbar>
     <div class="header-bar">
       <div class="title">Admin</div>
-      <ion-icon name="log-out-outline" class="logout-icon"></ion-icon>
+      <ion-icon name="log-out-outline" class="logout-icon" (click)="goBack()"></ion-icon>
     </div>
   </ion-toolbar>
 </ion-header>
@@ -19,13 +19,12 @@
   <!-- ACCOUNT LIST -->
   <div class="account-list">
 
-    <ion-card class="account-card">
+    <ion-card class="account-card" routerLink="/account-info">
       <ion-card-content class="account-item">
         <div class="info">
           <div class="email">account.one@email.com</div>
           <span class="status active">Đang hoạt động</span>
         </div>
-        <!-- <ion-icon name="ellipsis-vertical" class="menu-icon"></ion-icon> -->
       </ion-card-content>
     </ion-card>
 
