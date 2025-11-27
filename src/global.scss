@@ -36,27 +36,47 @@
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
 // @import '@ionic/angular/css/palettes/dark.system.css';
 
-/* ==== MENU & HEADER MÀU TRẮNG ==== */
 
-// ion-header,
-// ion-toolbar {
-//     --background: #fff !important;
-//     --color: #000 !important;
-//     /* Chữ đen */
-// }
+/* ===============================
+   FIX BUTTON GROUP
+   =============================== */
+.custom-delete-alert .alert-button-group.sc-ion-alert-ios {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    /* NGĂN KHÔNG CHO NÓ WRAP */
+    justify-content: space-between !important;
+    gap: 12px !important;
+    /* KHOẢNG CÁCH GIỮA 2 NÚT */
+    padding: 14px 20px !important;
+    border-top: none !important;
+}
 
-// ion-content {
-//     --background: #fff;
-//     color: #000 !important;
-//     /* chữ trong content */
-// }
+/* ===============================
+   BUTTON STYLE
+   =============================== */
+.custom-delete-alert .alert-button {
+    flex: 1 1 auto !important;
+    /* 2 nút bằng nhau */
+    margin: 0 !important;
+    border-radius: 25px !important;
+    padding: 12px 0 !important;
+    font-weight: 600 !important;
+    box-shadow: none !important;
+}
 
-// ion-menu {
-//     --background: #fff !important;
-// }
+/* ===============================
+   NÚT HỦY
+   =============================== */
+.custom-delete-alert .alert-button-role-cancel {
+    background: #e9e9e9 !important;
+    color: #333 !important;
+}
 
-// ion-list,
-// ion-item {
-//     --background: #fff !important;
-//     --color: #000 !important;
-// }
+/* ===============================
+   NÚT XÓA
+   =============================== */
+.custom-delete-alert .alert-button-role-confirm {
+    background: #ff3b30 !important;
+    color: #fff !important;
+}
