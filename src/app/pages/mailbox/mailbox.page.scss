@@ -251,3 +251,194 @@
 //     background: #ffecec !important;
 //     border-radius: 12px;
 // }
+
+.modal-wrapper {
+    --background: rgba(0, 0, 0, 0.25);
+
+    .modal-box {
+        background: #fff;
+        border-radius: 18px;
+        padding: 20px;
+        width: 92%;
+        margin: 80px auto 0 auto;
+        box-shadow: 0 4px 18px rgba(0, 0, 0, 0.15);
+    }
+
+    .modal-header {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 18px;
+
+        .title {
+            font-weight: 700;
+            font-size: 18px;
+        }
+
+        .close-btn {
+            font-size: 26px;
+            cursor: pointer;
+        }
+    }
+
+    /* ----- TOGGLE BLOCK CHUNG ----- */
+    .toggle-block {
+        background: #f4f4f4;
+        /* nền xám như input-box */
+        padding: 8px 14px;
+        /* padding giống input-box */
+        border-radius: 17px;
+        /* bo tròn */
+        display: flex;
+        flex-direction: column;
+        /* sắp xếp label và toggle theo cột */
+        margin-top: 8px;
+    }
+
+    /* Optional: căn toggle bên phải */
+    .toggle-block ion-toggle {
+        align-self: flex-start;
+        /* hoặc flex-end nếu muốn toggle bên phải */
+        zoom: 0.9;
+
+    }
+
+
+    .field-label {
+        font-size: 15px;
+        font-weight: 600;
+        margin-bottom: 6px;
+        display: block;
+        margin-top: 8px;
+    }
+
+    .field-desc {
+        margin-top: -5px;
+        display: block;
+        margin-bottom: 8px;
+        color: #666;
+    }
+
+    /* ----- INPUT BOX ----- */
+    .input-box {
+        background: #f4f4f4;
+        padding: 5px 14px;
+        border-radius: 17px;
+
+        ion-input {
+            --padding-start: 0;
+        }
+    }
+
+
+    /* ----- TOGGLE BOX ----- */
+    .toggle-box {
+        background: #f4f4f4;
+        padding: 10px 14px;
+        border-radius: 17px;
+        display: flex;
+        align-items: center;
+
+        ion-toggle {
+            zoom: 0.9;
+        }
+    }
+
+
+    /* ----- TOGGLE ở cuối block ----- */
+    .toggle-icon-wrapper {
+        text-align: right;
+        margin-top: -6px;
+
+        ion-toggle {
+            zoom: 0.9;
+        }
+    }
+
+    /* Khung bao quanh select */
+    .select-box {
+        position: relative;
+        background: #f4f4f4;
+        border: 1px solid #ccc;
+        border-radius: 17px;
+        padding: 5px 14px;
+    }
+
+
+    /* Mũi tên dropdown */
+    .select-box::after {
+        // content: "▼";
+        position: absolute;
+        right: 14px;
+        top: 50%;
+        transform: translateY(-50%);
+        pointer-events: none;
+        font-size: 12px;
+        color: #666;
+    }
+
+
+    /* Remove padding mặc định của ion-select để vừa khung */
+    .select-box ion-select {
+        width: 100%;
+        --padding-start: 0;
+        --padding-end: 25px;
+        /* tạo chỗ cho mũi tên */
+    }
+
+
+    /* ----- Buttons ----- */
+    .button-row {
+        margin-top: 26px;
+        display: flex;
+        justify-content: space-between;
+
+        ion-button {
+            width: 48%;
+            height: 35px;
+            border-radius: 12px;
+            font-weight: 600;
+        }
+
+        .confirm {
+            --background: #007bff;
+            color: #fff;
+        }
+    }
+
+    .folder-children ion-item {
+        --padding-start: 40px;
+    }
+
+}
+
+/* ===== FIX CHỮ KHÔNG HIỆN TRONG POPOVER ===== */
+
+.popover-menu {
+    ion-item.popover-item {
+        --background: #fff !important;
+        color: #000 !important;
+        --color: #000 !important;
+
+        /* Bắt buộc để text hiện */
+        &::part(native),
+        &::part(inner),
+        .input-wrapper,
+        span,
+        div {
+            color: #000 !important;
+        }
+
+        /* tránh bị nén chiều cao */
+        --min-height: 38px !important;
+        height: 38px !important;
+    }
+}
+
+.child-folders {
+    padding-left: 20px;
+}
+
+.child-item {
+    --padding-start: 40px;
+    /* hoặc chỉnh theo ý bạn */
+}
